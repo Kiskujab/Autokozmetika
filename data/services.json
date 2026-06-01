@@ -1,0 +1,113 @@
+{
+  "currency": "Ft",
+  "studio": {
+    "name": "Apex Detailing Studio",
+    "tagline": "Industrial Titanium & Nordic Minimal precizitás",
+    "value_points": [
+      "Lézeres rétegvastagság-mérés minden polírozás előtt és után",
+      "Pormentes, zárt, kontrollált megvilágítású és páratartalmú stúdió",
+      "Prémium svájci és japán alapanyagok"
+    ]
+  },
+  "packages": [
+    {
+      "id": "essential-refresh",
+      "name": "Essential Refresh",
+      "subtitle": "Alapos felfrissítés és védelem",
+      "tagline": "A klinikai tisztaság belépőszintje",
+      "base_price": 89000,
+      "duration": "1 nap (6–8 munkaóra)",
+      "duration_days": 1,
+      "size_multiplier_applies": true,
+      "highlight": false,
+      "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1200&q=80",
+      "short_description": "Kétfázisú külső kézi mosás, agyagozás (gyurma) és tartós szilánt védelem a hétköznapi ragyogásért.",
+      "features": [
+        "Kétfázisú, érintésmentes előmosás pH-semleges habbal",
+        "Kézi kontaktmosás prémium mikroszálas kesztyűvel",
+        "Teljes karosszéria agyagozás (gyurma) a tapadó szennyeződések eltávolítására",
+        "Vasoldó (fallout) kezelés a fémszemcsékre",
+        "Egylépcsős, finom fénykorrekciós polír a fakó felületekre",
+        "Tartós szilánt (sealant) védelem, kb. 6 hónap élettartam",
+        "Felnik alapos tisztítása és gyorsbevonata",
+        "Gumiabroncs- és külső műanyag ápolás"
+      ],
+      "included_summary": "Gyurma + 1 lépcsős polír + szilánt védelem + felni tisztítás"
+    },
+    {
+      "id": "signature-polish",
+      "name": "Signature Polish",
+      "subtitle": "Többlépcsős fénykorrekció",
+      "tagline": "A stúdiónk védjegye: tükörsima lakk",
+      "base_price": 219000,
+      "duration": "2 nap (14–18 munkaóra)",
+      "duration_days": 2,
+      "size_multiplier_applies": true,
+      "highlight": true,
+      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80",
+      "short_description": "Háromlépcsős gépi polírozás lézeres rétegvastagság-méréssel, a karcok és holográfok 85–90%-os eltávolításáért.",
+      "features": [
+        "Teljes Essential Refresh előkészítés (mosás, gyurma, vasoldás)",
+        "Lézeres lakkrétegvastagság-mérés minden panelen, dokumentált értékekkel",
+        "Háromlépcsős gépi polírozás (vágó, finomító, fényező fázis)",
+        "Swirl-ök, holográfok és finom karcok 85–90%-os korrekciója",
+        "Kontrollált megvilágítású bokszban végzett minőség-ellenőrzés",
+        "9 hónapos prémium hibrid bevonat a friss lakkfelületre",
+        "Felnik mély tisztítása és védőbevonata",
+        "Üvegfelületek tisztítása és lepergető kezelése",
+        "Belső tér alapszintű frissítése (porszívózás, felülettisztítás)"
+      ],
+      "included_summary": "Gyurma + 3 lépcsős polír + lézeres mérés + 9 hó hibrid bevonat"
+    },
+    {
+      "id": "ceramic-elite",
+      "name": "Ceramic Elite",
+      "subtitle": "9H kvarc/kerámia bevonat",
+      "tagline": "Évekig tartó, üvegkemény ragyogás",
+      "base_price": 389000,
+      "duration": "3 nap (20–26 munkaóra)",
+      "duration_days": 3,
+      "size_multiplier_applies": true,
+      "highlight": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+      "short_description": "Teljes többlépcsős fénykorrekció után professzionális 9H keménységű kvarc/kerámia bevonat, akár 5 év garanciával.",
+      "features": [
+        "Teljes Signature Polish szintű, többlépcsős fénykorrekció",
+        "Panel-előkészítés és zsírtalanítás IPA-oldattal a tökéletes tapadásért",
+        "9H keménységű, japán kvarc/kerámia bevonat 2 rétegben a karosszérián",
+        "Hidrofób (vízlepergető) topréteg a könnyű tisztíthatóságért",
+        "Felnik kerámia bevonata (oldalanként le- és felszerelve)",
+        "Üveg- és műanyag elemek dedikált kerámia bevonata",
+        "Pormentes, kontrollált páratartalmú kötési idő a stúdióban",
+        "Akár 5 év írásos bevonatgarancia és karbantartási útmutató",
+        "Ünnepélyes átadás dokumentált rétegvastagság-jegyzőkönyvvel"
+      ],
+      "included_summary": "Teljes polír + 2 réteg 9H kerámia + felni + üveg bevonat, 5 év garancia"
+    },
+    {
+      "id": "ultimate-ppf-shield",
+      "name": "Ultimate PPF Shield",
+      "subtitle": "Öngyógyuló PPF karosszériavédő fólia",
+      "tagline": "A legmagasabb szintű fizikai védelem",
+      "base_price": 1290000,
+      "duration": "4 nap (28–36 munkaóra)",
+      "duration_days": 4,
+      "size_multiplier_applies": true,
+      "highlight": false,
+      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+      "short_description": "Teljes karosszériát fedő öngyógyuló PPF fólia precíz, plotteres szabással, kerámia toppréteggel kombinálva.",
+      "features": [
+        "Teljes körű előkészítés és fénykorrekciós polír a fólia alá",
+        "Öngyógyuló (self-healing) PPF fólia: a finom karcok hő hatására eltűnnek",
+        "Számítógépes plotteres szabásminta a tökéletes, vágásmentes illesztésért",
+        "Élbehajtott (wrapped edge) szegélyek a láthatatlan átmenetért",
+        "Kőfelverődés, rovarmaradvány és kémiai hatások elleni fizikai védelem",
+        "Kerámia topréteg a PPF fólián a hidrofób tulajdonságért",
+        "Prémium svájci alapanyagok, akár 10 év gyártói garanciával",
+        "Pormentes, zárt kamrában végzett applikáció",
+        "Részleges (front pack) és teljes fóliázás is kérhető konzultáció után"
+      ],
+      "included_summary": "Teljes öngyógyuló PPF + kerámia topréteg + élbehajtás, akár 10 év garancia"
+    }
+  ]
+}

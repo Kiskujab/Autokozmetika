@@ -1,0 +1,34 @@
+{
+  "faqs": [
+    {
+      "id": "ceramic-home-care",
+      "question": "Hogyan tisztítsam otthon a kerámia bevonattal ellátott autómat?",
+      "answer": "A kerámia bevonat hidrofób (vízlepergető) tulajdonsága miatt a szennyeződés sokkal kevésbé tapad meg, így a tisztítás lényegesen egyszerűbb. Mindig használjon kétvödrös mosási technikát: az egyik vödör a tiszta, pH-semleges samponos vízé, a másik a kesztyű kiöblítéséé. Kerülje az agresszív, lúgos vagy savas tisztítószereket, valamint az automata kefés mosókat, mert ezek idővel rongálják a hidrofób toppréteget. Mosás után puha mikroszálas kendővel vagy szárító ronggyal itassa fel a vizet, hogy ne maradjanak vízkőfoltok. Havonta egyszer ajánlott egy kerámia-kompatibilis booster spray használata, amely felfrissíti a lepergető hatást és meghosszabbítja a bevonat élettartamát."
+    },
+    {
+      "id": "ppf-self-healing",
+      "question": "Mit jelent az, hogy a PPF fólia öngyógyuló, és tényleg eltűnnek a karcok?",
+      "answer": "Az öngyógyuló (self-healing) PPF fólia felső rétege egy speciális, hőre reagáló elasztomer polimerből készül. A mindennapi használat során keletkező finom, hajszálkarcok (swirl-ök) hő hatására – például napsütésben, meleg vízzel való leöblítéskor vagy hajszárítóval melegítve – molekuláris szinten visszarendeződnek, így a karc szabad szemmel eltűnik. Fontos azonban tisztázni, hogy ez csak a felületi, a fólia rétegét nem átszakító karcokra igaz. A mélyebb, éles tárgy okozta vágások vagy a fóliát teljesen átszakító sérülések nem gyógyulnak be maguktól. A PPF elsődleges feladata, hogy a kőfelverődés és a hétköznapi sérülések ne az autó eredeti lakkjában, hanem az áldozati fóliarétegben keletkezzenek."
+    },
+    {
+      "id": "warranty-conditions",
+      "question": "Milyen garanciális feltételek vonatkoznak a bevonatokra és a fóliára?",
+      "answer": "A Ceramic Elite kerámia bevonatra a felhasznált anyagtól függően akár 5 év, az Ultimate PPF Shield öngyógyuló fóliára akár 10 év írásos gyártói garanciát biztosítunk. A garancia érvényességének feltétele, hogy az autót a stúdiónk útmutatója szerint, megfelelő, nem agresszív szerekkel ápolja, és évente egyszer elhozza hozzánk egy ingyenes ellenőrző (inspection) alkalomra. A garancia kiterjed a bevonat lepattogzására, sárgulására és a hidrofób tulajdonság idő előtti elvesztésére, de nem fedezi a mechanikai sérüléseket, a balesetből eredő károkat, valamint a nem rendeltetésszerű használatot vagy az automata kefés mosók okozta kopást. Minden átadáskor dokumentált rétegvastagság-jegyzőkönyvet és garanciakártyát adunk át."
+    },
+    {
+      "id": "why-3-4-days",
+      "question": "Miért tart egy prémium detailing munka akár 3-4 napig is?",
+      "answer": "A valódi prémium minőség nem siettethető. Egy 9H kerámia bevonat vagy egy teljes PPF fóliázás esetében a munkaidő nagy részét a precíz előkészítés teszi ki: a többlépcsős kézi mosás, az agyagozás, a vasoldás, majd a többlépcsős gépi fénykorrekciós polírozás, amely önmagában 14–20 munkaórát is igénybe vehet. A bevonat felhordása előtt a lakkot IPA-oldattal teljesen zsírtalanítani kell, majd a bevonatnak pormentes, kontrollált hőmérsékletű és páratartalmú környezetben kell kikötnie és kikeményednie – ezt a folyamatot felgyorsítani a minőség rovására menne. A PPF fólia esetében a plotteres szabás, a precíz illesztés és az élbehajtás panelenként aprólékos kézi munka. A 3-4 nap garantálja, hogy az autó hibátlan, buborék- és porszemcsementes, évekig tartó eredménnyel hagyja el a stúdiót."
+    },
+    {
+      "id": "laser-measurement",
+      "question": "Miért fontos a lézeres rétegvastagság-mérés a polírozás előtt?",
+      "answer": "Az autó gyári lakkrétege véges vastagságú, és minden gépi polírozás során egy minimális, mikronban mérhető mennyiséget távolítunk el belőle. A lézeres (elektronikus) rétegvastagság-mérővel panelenként pontosan megmérjük a clear coat (átlátszó lakk) vastagságát, így biztonságosan tudjuk meghatározni, mennyi anyag korrigálható a lakk veszélyeztetése nélkül. Ez különösen fontos újrafényezett, korábban már polírozott vagy baleseti autóknál, ahol a lakkréteg egyenetlen lehet. A mérési eredményeket dokumentáljuk, és átadáskor jegyzőkönyvben rögzítjük – ez garantálja a szakszerű, biztonságos és átlátható munkavégzést."
+    },
+    {
+      "id": "studio-environment",
+      "question": "Miben más egy pormentes, kontrollált stúdió egy átlagos műhelynél?",
+      "answer": "A bevonatok és fóliák minőségét rendkívül érzékenyen befolyásolja a környezet. Stúdiónk zárt, túlnyomásos szellőztetéssel ellátott kamra, ahol a levegőben szálló por mennyisége minimális – ez megakadályozza, hogy a friss bevonatba vagy a fólia alá porszemcsék kerüljenek. A kontrollált hőmérséklet és páratartalom biztosítja a kerámia bevonatok megfelelő kötési idejét és tapadását, miközben a speciális, árnyalatosan szabályozható LED-megvilágítás (detailing lighting) lehetővé teszi, hogy a polírozás során a legfinomabb karc és holográf is láthatóvá váljon. Egy átlagos, nyitott vagy poros műhelyben ezek a feltételek nem garantálhatók, ami a végeredmény minőségének és tartósságának rovására megy."
+    }
+  ]
+}
